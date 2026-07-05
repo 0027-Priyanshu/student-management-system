@@ -1,18 +1,100 @@
-# Student Management System
+# 🎓 Student Management System
 
-A full-stack Student Management System with JWT authentication, role-based
-access (Admin / Student), student & course management, dashboard stats, and
-search/filter/pagination.
+A full-stack Student Management System built using the MERN Stack with JWT Authentication and Role-Based Access Control.
 
-## Project Structure
+## 🚀 Features
 
+### Authentication
+- User Registration
+- User Login
+- JWT Authentication
+- Role-Based Authorization (Admin & Student)
+
+### Student Module
+- Add Student
+- Update Student
+- Delete Student
+- View Student Details
+- Search Students
+- Filter by Course
+- Pagination
+
+### Course Module
+- Add Course
+- Update Course
+- Delete Course
+- Assign Course to Student
+
+### Dashboard
+- Total Students
+- Total Courses
+- Recent Registrations
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Axios
+- React Router
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT
+- bcrypt
+
+---
+
+# Screenshots
+
+## Login
+
+<img width="374" height="423" alt="login" src="https://github.com/user-attachments/assets/82c35a47-7a29-45f0-ad1b-882c49455cab" />
+
+
+---
+
+## Dashboard
+
+<img width="1462" height="408" alt="dashboard-sms" src="https://github.com/user-attachments/assets/570d4fa3-ac53-4784-abf0-89651851ee05" />
+
+
+---
+
+## Students
+
+<img width="1461" height="358" alt="students" src="https://github.com/user-attachments/assets/f5339702-3d59-47c2-b2ed-e659c0a227b6" />
+
+
+---
+
+## Courses
+
+<img width="1468" height="383" alt="courses" src="https://github.com/user-attachments/assets/2dec662c-8c74-4b78-81d4-794018d69f8d" />
+
+
+---
+
+## Profile
+
+<img width="1461" height="331" alt="profile" src="https://github.com/user-attachments/assets/adf207cc-3592-4fe5-a813-427da2bb5a72" />
+
+
+---
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/student-management-system.git
 ```
-student-management-system/
-├── backend/     # Express + TypeScript + MongoDB (Mongoose) API
-└── frontend/    # React + TypeScript + Vite SPA
-```
 
-## Backend Setup
+### Backend
 
 ```bash
 cd backend
@@ -20,24 +102,7 @@ npm install
 npm run dev
 ```
 
-The backend reads config from `backend/.env`:
-
-```
-PORT=8002
-MONGO_URI=mongodb://localhost:27017/student007_db
-JWT_SECRET=supersecret123
-```
-
-Make sure MongoDB is running locally (or update `MONGO_URI` to point at your
-own instance, e.g. MongoDB Atlas). On first successful connection, the server
-auto-seeds a default admin account if one doesn't already exist:
-
-- **Email:** `admin@gmail.com`
-- **Password:** `admin123`
-
-The API will be available at `http://localhost:8002/api/v1`.
-
-## Frontend Setup
+### Frontend
 
 ```bash
 cd frontend
@@ -45,24 +110,16 @@ npm install
 npm run dev
 ```
 
-The frontend runs on Vite's dev server (default `http://localhost:5173`) and
-talks to the backend at `http://localhost:8002/api/v1` (configured in
-`frontend/src/services/api.ts`). Update that base URL if you run the backend
-on a different port/host.
+## Environment Variables
 
-## Features
+Create a `.env` file inside the backend.
 
-- **Auth:** Register / Login with JWT, role-based access (Admin, Student)
-- **Students:** Add, edit, delete, view profile, search by name, filter by
-  course, pagination
-- **Courses:** Add, edit, delete, assign courses to students, view enrolled
-  courses
-- **Dashboard** (Admin only): total students, total courses, recent
-  registrations
-- Students can view the Students/Courses/Profile pages but only Admins can
-  create/edit/delete records or view the Dashboard.
+```env
+PORT=8002
+MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
+JWT_SECRET=YOUR_SECRET_KEY
+```
 
-## Default Login
+## Author
 
-Use the seeded admin account above, or register a new account from the
-`/register` page (choose the "Admin" or "Student" role at signup).
+Priyanshu Lunechiya
